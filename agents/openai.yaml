@@ -1,0 +1,7 @@
+interface:
+  display_name: "PPTX Courseware Study"
+  short_description: "Turn PPTX courseware into study materials"
+  default_prompt: "Use $pptx-courseware-study to turn this PPTX courseware into key points, a knowledge framework, exam questions, and revision notes."
+
+policy:
+  allow_implicit_invocation: true
